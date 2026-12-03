@@ -63,7 +63,7 @@ These are sensible habits, not findings. Nothing went wrong on our one car, so n
 - **Read back after writing.** The script does this and reports whether all four match. Ours matched exactly.
 
 ## What we did not verify
-- **Which sensor is on which wheel.** The unit accepted all four write codes, but we didn't check which physical wheel each code selects. We assigned the new sensors to wheels arbitrarily, so the dash may not point to the right corner when one tire is low.
+- **Which sensor is on which wheel.** The unit accepted all four write codes, but we didn't check which physical wheel each code selects, and we assigned the new sensors to wheels arbitrarily. It made no difference on this car: the dash has a single TPMS light with no per-wheel indication. A scan tool that shows per-wheel readings or codes would list them under the positions we assigned, which may not match the physical wheels.
 - **Other cars and units.** One vehicle only. The unit's type code (ECU ID, 5 bytes at address 0x70) was `11 00 01 00 03`. This identifies the kind of unit, not your car, and other Honda TPMS units may use a different one.
 - **Waking sensors.** We did not investigate triggering sensors. We looked for it in the firmware below and found nothing; it is probably in a separate trigger tool. It isn't needed for registration.
 - **CAN.** Honda's own diagnostic data also lists a separate CAN-based TPMS system. We didn't test CAN on the car, because K-line was enough.
